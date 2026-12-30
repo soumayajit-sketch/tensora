@@ -27,3 +27,5 @@ Progress is saved only in your own browser. Clearing browser data will erase it.
 Built by Soumaya with Claude Code.
 
 Uses [three.js](https://threejs.org) (MIT License) and the fonts Baloo 2 and Atkinson Hyperlegible (SIL Open Font License).
+
+Feedback is welcome.
